@@ -19,6 +19,8 @@ jobs:
         working-directory: kandil-apk
       - run: npx cap add android
         working-directory: kandil-apk
+      - run: npx @capacitor/assets generate --android
+        working-directory: kandil-apk
       - run: npx cap sync android
         working-directory: kandil-apk
       - run: chmod +x gradlew && ./gradlew assembleDebug
